@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Genie</title>
+    <!-- Local Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Local Bootstrap Icons -->
+    <link rel="stylesheet" href="icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#" id="elNavBrand" aria-label="Resume Genie Home">
+                <i class="bi bi-magic me-2" aria-hidden="true"></i>
+                <span>Resume Genie</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#elNavMenu" aria-controls="elNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="elNavMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#builder" id="elNavLinkBuilder">
+                            <i class="bi bi-hammer me-1"></i>Builder
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume" id="elNavLinkResume">
+                            <i class="bi bi-file-earmark-person me-1"></i>Resume
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#settings" id="elNavLinkSettings">
+                            <i class="bi bi-gear me-1"></i>Settings
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#credits" id="elNavLinkCredits">
+                            <i class="bi bi-info-circle me-1"></i>Credits
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container my-4" id="elMainContent">
+        <!-- Views will be injected here -->
+    </main>
+
+    <!-- Toast/Notification System -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="elToastContainer">
+        <!-- Toasts injected here -->
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/state.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/components/builder.js"></script>
+    <script src="js/components/resume.js"></script>
+    <script src="js/components/settings.js"></script>
+    <script src="js/components/credits.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

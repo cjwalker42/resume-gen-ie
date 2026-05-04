@@ -1,0 +1,28 @@
+{
+  "name": "resume-genie",
+  "version": "1.0.0",
+  "description": "Offline-capable resume builder with Gemini AI integration.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server.js"
+  },
+  "keywords": [
+    "resume",
+    "builder",
+    "electron",
+    "sqlite",
+    "gemini"
+  ],
+  "author": "Camden",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "electron": "^41.5.0"
+  }
+}
